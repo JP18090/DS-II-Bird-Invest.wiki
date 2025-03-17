@@ -4,7 +4,8 @@
 <img width="667" height="467" src="https://github.com/user-attachments/assets/6a2487c9-8bab-437a-b2d5-ac7deea34c22" alt="Imagem 667x467">
 
 
-<p dir="ltr" style="line-height:1.38;margin-left: 36pt;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Casos de uso de forma resumida:</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span>
+###  <p dir="ltr" style="line-height:1.38;margin-left: 36pt;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span>
+## Casos de uso de forma resumida:
 
 <span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br /></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Criar Conta:</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> O usuário preenche os dados necessários (nome, e-mail, senha, cpf). O sistema valida as informações. O usuário confirma a criação da conta. O sistema registra o usuário, gera um identificador e envia uma confirmação.</span></p><p>
 
@@ -44,7 +45,378 @@
 <span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Receber Relatórios:</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">O investidor solicita a opção de gerar relatórios. O sistema verifica se o investidor é cadastrado. O sistema pergunta ao investidor qual o período para gerar o relatório. O investidor escolhe o período. O sistema devolve um relatório da atividade da conta nesse período.</span></p>
 
 <span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Consultar Fundos:</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">O investidor solicita a opção de consultar fundos. O sistema verifica se o investidor é cadastrado. O sistema devolve ao investidor seus fundos.</span></p>
+## Especificação de casos de uso: 
 
+Caso de Uso: Criar Conta
+
+Ator: Investidor
+
+Descrição: Permite que um investidor crie uma conta no sistema para realizar aplicações financeiras.
+Pré-condição: O investidor deve fornecer dados válidos para cadastro.
+
+Fluxo Principal:
+O investidor acessa a opção "Criar Conta".
+O sistema solicita informações pessoais e financeiras.
+O investidor preenche os dados e confirma.
+O sistema valida as informações.
+O sistema cria a conta e envia a confirmação.
+
+Fluxo Alternativo:
+4a. Se os dados forem inválidos, o sistema exibe uma mensagem de erro e solicita correção.
+Exceções: Falha no servidor, CPF/CNPJ já cadastrado.
+Pós-condição: Conta criada e pronta para uso.
+<hr>
+Caso de Uso: Apagar Conta
+
+Ator: Investidor
+
+Descrição: Permite ao investidor excluir sua conta do sistema.
+Pré-condição: O investidor deve estar autenticado e sem saldo investido.
+
+Fluxo Principal:
+O investidor acessa a opção "Apagar Conta".
+O sistema verifica se há saldo ou investimentos ativos.
+O sistema solicita a confirmação do investidor.
+O sistema exclui a conta.
+O sistema exibe a confirmação da exclusão.
+
+Fluxo Alternativo:
+2a. Se houver saldo ou investimentos ativos, o sistema impede a exclusão e informa o motivo.
+Exceções: Falha no banco de dados, erro de autenticação.
+
+Pós-condição: Conta excluída com sucesso.
+<hr>
+
+Caso de Uso: Aplicar
+
+Ator: Investidor
+
+Descrição: Permite ao investidor realizar uma aplicação financeira.
+Pré-condição: O investidor deve ter saldo disponível na conta.
+
+Fluxo Principal:
+O investidor acessa a opção "Aplicar".
+O sistema exibe os fundos disponíveis para investimento.
+O investidor escolhe um fundo e informa o valor.
+O sistema valida o saldo e processa a aplicação.
+O sistema confirma a aplicação e exibe os detalhes.
+
+Fluxo Alternativo:
+4a. Se o saldo for insuficiente, o sistema informa o erro e sugere um novo valor.
+Exceções: Erro no processamento, falha de conexão.
+
+Pós-condição: Aplicação realizada com sucesso.
+<hr>
+
+Caso de Uso: Retirar Aplicação
+
+Ator: Investidor
+
+Descrição: Permite ao investidor resgatar valores investidos.
+Pré-condição: O investidor deve ter aplicações disponíveis para resgate.
+
+Fluxo Principal:
+O investidor acessa a opção "Retirar Aplicação".
+O sistema exibe os fundos com saldo disponível para resgate.
+O investidor seleciona um fundo e define o valor a ser retirado.
+O sistema valida a solicitação e processa o resgate.
+O sistema transfere o valor para a conta do investidor.
+O sistema exibe a confirmação da retirada.
+
+Fluxo Alternativo:
+4a. Se o fundo tiver regras de resgate que impeçam a retirada, o sistema informa ao investidor.
+Exceções: Falha no processamento, fundo com liquidez restrita.
+
+Pós-condição: Valor retirado com sucesso.
+<hr>
+
+Caso de Uso: Simular Investimentos
+
+Ator: Investidor
+
+Descrição: Permite que o investidor simule um investimento antes de aplicá-lo.
+Pré-condição: O investidor deve estar autenticado.
+
+Fluxo Principal:
+O investidor acessa a opção "Simular Investimentos".
+O sistema exibe os fundos disponíveis para simulação.
+O investidor escolhe um fundo e informa um valor de investimento.
+O sistema calcula o retorno estimado com base em parâmetros definidos.
+O sistema exibe os resultados da simulação.
+
+Fluxo Alternativo:
+4a. Se o valor informado for inferior ao mínimo exigido, o sistema exibe uma mensagem de erro.
+Exceções: Falha no cálculo, erro no banco de dados.
+
+Pós-condição: Simulação realizada com sucesso.
+<hr>
+
+Caso de Uso: Consultar Fundos
+
+Ator: Investidor
+
+Descrição: Permite ao investidor visualizar informações sobre os fundos disponíveis.
+Pré-condição: O investidor deve estar autenticado.
+
+Fluxo Principal:
+O investidor acessa a opção "Consultar Fundos".
+O sistema exibe a lista de fundos disponíveis.
+O investidor seleciona um fundo para visualizar detalhes.
+O sistema exibe informações como rentabilidade, regras e histórico.
+
+Fluxo Alternativo:
+2a. Se não houver fundos disponíveis, o sistema exibe uma mensagem informativa.
+Exceções: Erro no carregamento dos dados.
+
+Pós-condição: Informações exibidas com sucesso.
+<hr>
+
+Caso de Uso: Receber Relatórios
+
+Ator: Investidor
+
+Descrição: Permite ao investidor receber relatórios sobre seus investimentos.
+Pré-condição: O investidor deve ter investimentos ativos.
+
+Fluxo Principal:
+O sistema gera automaticamente relatórios periódicos.
+O investidor acessa a opção "Receber Relatórios".
+O sistema disponibiliza o relatório para download ou envio por e-mail.
+O investidor visualiza o relatório.
+
+Fluxo Alternativo:
+3a. Se não houver relatórios disponíveis, o sistema informa ao investidor.
+Exceções: Falha no envio do relatório, erro de autenticação.
+
+Pós-condição: Relatório entregue ao investidor.
+<hr>
+
+Caso de Uso: Acompanhar Renda
+
+Ator: Investidor
+
+Descrição: Permite ao investidor monitorar a rentabilidade de seus investimentos.
+Pré-condição: O investidor deve ter aplicações financeiras ativas.
+
+Fluxo Principal:
+O investidor acessa a opção "Acompanhar Renda".
+O sistema exibe um painel com os investimentos ativos.
+O investidor pode visualizar gráficos e projeções de rentabilidade.
+
+Fluxo Alternativo:
+2a. Se o investidor não tiver aplicações ativas, o sistema exibe uma mensagem informativa.
+Exceções: Erro na exibição dos dados, falha na conexão.
+
+Pós-condição: Informações de rendimento exibidas corretamente.
+<hr>
+
+Caso de Uso: Gerar Relatórios
+
+Ator: AdminFundos
+
+Descrição: Permite ao administrador gerar relatórios sobre investimentos, desempenho dos fundos e movimentações financeiras.
+
+Pré-condição: O administrador deve estar autenticado no sistema.
+
+Fluxo Principal:
+O administrador acessa a opção "Gerar Relatórios".
+O sistema exibe as opções de relatórios disponíveis.
+O administrador seleciona o tipo de relatório desejado e o período.
+O sistema processa os dados e gera o relatório.
+O sistema disponibiliza o relatório para download ou visualização.
+
+Fluxo Alternativo:
+4a. Se não houver dados suficientes para o período selecionado, o sistema informa ao administrador.
+Exceções: Falha no processamento dos dados, erro no banco de dados.
+Pós-condição: Relatório gerado e disponível para consulta.
+<hr>
+
+Caso de Uso: Validar Pagamentos
+
+Ator: AdminFundos
+
+Descrição: Permite ao administrador validar pagamentos de aplicações e retiradas feitas pelos investidores.
+
+Pré-condição: O sistema deve possuir pagamentos pendentes para validação.
+
+Fluxo Principal:
+O administrador acessa a opção "Validar Pagamentos".
+O sistema exibe uma lista de pagamentos pendentes.
+O administrador seleciona um pagamento para análise.
+O sistema exibe os detalhes da transação.
+O administrador aprova ou rejeita o pagamento.
+O sistema confirma a decisão e atualiza o status do pagamento.
+
+Fluxo Alternativo:
+5a. Se houver inconsistências na transação, o administrador pode solicitar mais informações antes de validar.
+Exceções: Falha na comunicação com o sistema bancário, erro ao acessar os dados do pagamento.
+
+Pós-condição: Pagamento validado e atualizado no sistema.
+<hr>
+
+Caso de Uso: Fechar Fundo
+
+Ator: AdminFundos
+
+Descrição: Permite ao administrador encerrar um fundo de investimento e impedir novas aplicações.
+Pré-condição: O fundo deve estar ativo e sem aplicações em aberto.
+
+Fluxo Principal:
+O administrador acessa a opção "Fechar Fundo".
+O sistema exibe a lista de fundos ativos.
+O administrador seleciona o fundo a ser fechado.
+O sistema verifica se há aplicações em aberto.
+Se não houver impedimentos, o administrador confirma o fechamento.
+O sistema fecha o fundo e notifica os investidores.
+
+Fluxo Alternativo:
+4a. Se houver aplicações em aberto, o sistema impede o fechamento e exibe uma mensagem.
+Exceções: Falha no banco de dados, erro na comunicação com os investidores.
+
+Pós-condição: Fundo fechado com sucesso e investidores notificados.
+<hr>
+
+Caso de Uso: Abrir Fundo
+
+Ator: AdminFundos
+
+Descrição: Permite ao administrador criar um novo fundo de investimento.
+
+Pré-condição: O administrador deve ter permissão para cadastrar novos fundos.
+
+Fluxo Principal:
+O administrador acessa a opção "Abrir Fundo".
+O sistema solicita as informações do novo fundo (nome, rentabilidade, regras, liquidez).
+O administrador preenche os dados e confirma.
+O sistema valida as informações.
+O sistema cria o fundo e disponibiliza para os investidores.
+
+Fluxo Alternativo:
+4a. Se houver erros nos dados informados, o sistema solicita correções.
+Exceções: Falha no banco de dados, erro de autenticação.
+
+Pós-condição: Fundo criado e disponível para aplicações.
+<hr>
+
+Caso de Uso: Publicar Relatório
+
+Ator: AdminFundos
+
+Descrição: Permite ao administrador disponibilizar relatórios para os investidores e stakeholders.
+Pré-condição: O administrador deve ter um relatório pronto para publicação.
+
+Fluxo Principal:
+O administrador acessa a opção "Publicar Relatório".
+O sistema exibe a lista de relatórios disponíveis para publicação.
+O administrador seleciona o relatório e confirma a publicação.
+O sistema torna o relatório acessível aos investidores e stakeholders.
+
+Fluxo Alternativo:
+3a. Se o relatório estiver incompleto ou inválido, o sistema impede a publicação.
+Exceções: Falha no sistema, erro no formato do relatório.
+Pós-condição: Relatório publicado e disponível para consulta.
+<hr>
+
+Caso de Uso: Acompanhar Clientes
+
+Ator: AdminFundos
+
+Descrição: Permite ao administrador visualizar e gerenciar a base de clientes investidores.
+Pré-condição: O administrador deve estar autenticado no sistema.
+
+Fluxo Principal:
+O administrador acessa a opção "Acompanhar Clientes".
+O sistema exibe a lista de investidores cadastrados.
+O administrador pode buscar um investidor específico.
+O sistema exibe os detalhes do investidor, como aplicações, perfil de investimento e movimentações.
+
+Fluxo Alternativo:
+3a. Se o investidor não for encontrado, o sistema exibe uma mensagem informativa.
+Exceções: Falha no banco de dados, erro ao carregar informações.
+
+Pós-condição: Informações dos clientes acessadas com sucesso.
+<hr>
+
+Caso de Uso: Acessar Fundos
+
+Ator: Stakeholder
+
+Descrição: Permite que o stakeholder visualize informações sobre os fundos disponíveis no sistema.
+Pré-condição: O stakeholder deve estar autenticado no sistema.
+
+Fluxo Principal:
+O stakeholder acessa a opção "Acessar Fundos".
+O sistema exibe a lista de fundos disponíveis.
+O stakeholder pode selecionar um fundo para visualizar detalhes.
+O sistema exibe as informações sobre o fundo, como rentabilidade, liquidez e regras.
+
+Fluxo Alternativo:
+2a. Se não houver fundos disponíveis, o sistema exibe uma mensagem informativa.
+Exceções: Falha na consulta dos dados, erro no carregamento das informações.
+
+Pós-condição: Informações sobre os fundos visualizadas com sucesso.
+<hr>
+
+Caso de Uso: Monitorar Relatórios
+
+Ator: Stakeholder
+
+Descrição: Permite que o stakeholder acompanhe os relatórios financeiros e de desempenho dos fundos.
+Pré-condição: O stakeholder deve estar autenticado no sistema e ter permissão para visualizar relatórios.
+
+Fluxo Principal:
+O stakeholder acessa a opção "Monitorar Relatórios".
+O sistema exibe a lista de relatórios disponíveis.
+O stakeholder seleciona um relatório para visualizar.
+O sistema exibe o relatório com as informações detalhadas.
+
+Fluxo Alternativo:
+2a. Se não houver relatórios disponíveis, o sistema exibe uma mensagem informativa.
+Exceções: Falha na geração do relatório, erro ao carregar os dados.
+
+Pós-condição: Relatório acessado com sucesso.
+<hr>
+
+Caso de Uso: Solicitar Informações
+
+Ator: Stakeholder
+
+Descrição: Permite que o stakeholder solicite informações específicas sobre os fundos, investimentos ou relatórios.
+Pré-condição: O stakeholder deve estar autenticado no sistema.
+
+Fluxo Principal:
+O stakeholder acessa a opção "Solicitar Informações".
+O sistema exibe um formulário para a solicitação.
+O stakeholder preenche os detalhes da solicitação e a envia.
+O sistema registra a solicitação e a encaminha para análise.
+O sistema notifica o stakeholder quando houver uma resposta disponível.
+
+Fluxo Alternativo:
+3a. Se o formulário estiver incompleto, o sistema solicita correção antes do envio.
+Exceções: Falha na comunicação com a equipe de suporte, erro no banco de dados.
+Pós-condição: Solicitação registrada e aguardando resposta.
+<hr>
+
+Caso de Uso: Receber Notificações
+
+Ator: Stakeholder
+
+Descrição: Permite que o stakeholder receba notificações sobre atualizações de relatórios, fundos e movimentações relevantes.
+Pré-condição: O stakeholder deve estar cadastrado para receber notificações.
+
+Fluxo Principal:
+O sistema identifica eventos relevantes (novos relatórios, mudanças nos fundos, atualizações financeiras).
+O sistema gera uma notificação para os stakeholders cadastrados.
+O stakeholder acessa a opção "Receber Notificações".
+O sistema exibe a lista de notificações pendentes.
+O stakeholder pode visualizar detalhes das notificações.
+
+Fluxo Alternativo:
+2a. Se não houver notificações pendentes, o sistema informa o stakeholder.
+Exceções: Falha no envio de notificações, erro ao acessar o banco de dados.
+
+Pós-condição: Notificações recebidas e visualizadas com sucesso.
+<hr>
 <p dir="ltr" style="line-height:1.38;margin-left: 36pt;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Descrever 1 caso de uso crítico/mais importante do sistema de forma completa: </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">O ponto mais crítico do sistema é caso o saldo do investidor não for atualizado quando o fundo imobiliário for vendido.</span></p><p dir="ltr" style="line-height:1.38;margin-left: 36pt;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="border:none;display:inline-block;overflow:hidden;width:602px;height:352px;">
 <img width="638" height="788" src="https://github.com/user-attachments/assets/8f008ba1-62a5-4075-bb7d-4d860bd5b030" alt="Imagem 638x788">
 
