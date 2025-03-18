@@ -1,8 +1,43 @@
 Modelo de Domínio:
-
 1. Realize a modelagem de domínio para o projeto;
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
+
+<p> A modelagem do diagrama foi realizada com base em conceitos de modelagem de classes e relacionamentos UML, utilizando padrões de análise comuns em sistemas financeiros e de investimentos. Seguem as principais características da modelagem:
+
+### **1. Padrões de Análise Utilizados**
+- **Relacionamentos de agregação e composição**:  
+  - A classe `Fundolmobilario` está associada a `Stakeholder` em um relacionamento de composição (preenchido com losango), indicando que um fundo imobiliário é criado por um stakeholder e depende dele para existir.
+  - A relação entre `Conta` e `Investidor` é uma agregação, indicando que um investidor pode ter várias contas, mas uma conta pode existir sem um investidor específico.
+
+- **Generalização e especialização:**  
+  - Não há explicitamente herança no modelo, mas algumas entidades desempenham papéis distintos dentro do sistema.
+
+- **Relacionamentos entre entidades principais:**  
+  - A classe `Investidor` tem uma relação direta com `Conta`, `Renda` e `Relatório`, representando a aplicação de fundos e a recepção de informações financeiras.
+  - A classe `Pagamento` está associada a `AdminFundos`, que tem a responsabilidade de validar os pagamentos, garantindo uma hierarquia administrativa na aplicação.
+
+### **2. Baseado em Casos de Uso**
+- **Processo de aplicação e retirada de fundos**  
+  - A classe `Investidor` aplica dinheiro em `FundoImobiliario`, gerando `Renda`.  
+  - O investidor pode resgatar fundos (`ResgatarFundos`), o que aumenta o saldo da sua `Conta`.  
+  - O `Comprovante` é gerado, representando a finalização da transação.
+
+- **Geração e validação de relatórios**  
+  - O `Investidor` recebe relatórios financeiros (`Relatório`).  
+  - `AdminFundos` tem o papel de validar pagamentos (`Pagamento`), garantindo que os fundos sejam processados corretamente.  
+
+- **Monitoramento de fundos e notificações**  
+  - `Stakeholder` monitora os `Relatórios`, permitindo o acompanhamento do desempenho dos fundos.  
+  - `Stakeholder` recebe `Notificacoes`, representando um mecanismo de alerta sobre movimentações relevantes.
+
+### **3. Modificações e Decisões de Modelagem**
+- O relacionamento entre `ResgatarFundos` e `Comprovante` é representado com uma linha tracejada, sugerindo que o vínculo pode ser opcional ou baseado em regras de negócio.
+- O relacionamento entre `Pagamento` e `AdminFundos` foi modelado de forma a garantir que cada pagamento seja validado por pelo menos um administrador de fundos.
+
+A modelagem reflete um fluxo lógico baseado em operações financeiras, buscando garantir consistência entre os processos de aplicação, retirada e validação de fundos. </p>
+<img weigth="994" height="679" src="https://github.com/user-attachments/assets/dbb225d0-4b7c-42eb-b408-051f28e1e68c"/>
+<hr>
 
 Prototipação:
 
@@ -10,3 +45,7 @@ Prototipação:
 2. Vocês podem construir wireframes (baixa fidelidade);
 3. Façam essa atividade utilizando a ferramenta Figma;
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
+
+[Link Bird Invest](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=52-9&p=f&t=0BhOmOlH3R01J1Pf-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=52%3A9)
+
+
