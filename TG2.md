@@ -46,6 +46,6 @@ Prototipação:
 3. Façam essa atividade utilizando a ferramenta Figma;
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
-[Link Bird Invest](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=52-9&p=f&t=0BhOmOlH3R01J1Pf-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=52%3A9)
+[Link Bird Invest - Desktop ](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=4015-304&t=oAt0TfVhXwNENcvz-1)
 
-
+[Link Bird Invest - Mobile ](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=52-2&t=oAt0TfVhXwNENcvz-1)
