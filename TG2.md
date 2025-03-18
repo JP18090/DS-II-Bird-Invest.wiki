@@ -2,7 +2,7 @@ Modelo de Domínio:
 1. Realize a modelagem de domínio para o projeto;
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
-
+<hr> 
 <p> A modelagem do diagrama foi realizada com base em conceitos de modelagem de classes e relacionamentos UML, utilizando padrões de análise comuns em sistemas financeiros e de investimentos. Seguem as principais características da modelagem:
 
 ### **1. Padrões de Análise Utilizados**
