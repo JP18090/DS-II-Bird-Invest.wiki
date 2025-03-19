@@ -79,6 +79,7 @@ E, claro, tudo isso com um design amigável e cores agradáveis, tornando a expe
 <img src="https://github.com/user-attachments/assets/a504fe7c-7cd1-4052-9eb5-43d6dfb1964e" />
 <br>
 Aqui está a área onde você pode compartilhar seu feedback, que é muito importante para nós. Agradecemos sua contribuição!
+Se quiser ter uma experiencias mais interativa sinta-se a vontade para testar uma previa do sistema da Bird!.
 
 [Link Bird Invest - Desktop ](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=4015-304&t=oAt0TfVhXwNENcvz-1)
 
