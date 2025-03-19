@@ -36,7 +36,8 @@ Modelo de Domínio:
 - O relacionamento entre `Pagamento` e `AdminFundos` foi modelado de forma a garantir que cada pagamento seja validado por pelo menos um administrador de fundos.
 
 A modelagem reflete um fluxo lógico baseado em operações financeiras, buscando garantir consistência entre os processos de aplicação, retirada e validação de fundos. </p>
-<img weigth="994" height="679" src="https://github.com/user-attachments/assets/dbb225d0-4b7c-42eb-b408-051f28e1e68c"/>
+
+<img weigth="1132" height="583" src="https://github.com/user-attachments/assets/c5a684b2-c194-4b0d-8cf7-43584e65a821"/>
 <hr>
 
 Prototipação:
@@ -48,31 +49,36 @@ Prototipação:
 
 <img src="https://github.com/user-attachments/assets/4f0da4a7-2a68-4573-8ccc-394acc618866" />
 <br>
-Home Page
+A imagem acima representa a nossa Home Page, onde você encontrará os destaques do mercado imobiliário e novos empreendimentos. Também temos uma seção dedicada a contar um pouco sobre a nossa empresa, a Bird, além de compartilhar o feedback de alguns de nossos clientes. No canto superior direito, você pode encontrar nossas redes sociais. Sinta-se à vontade para nos seguir! 
 <hr>
 
 <img src="https://github.com/user-attachments/assets/d6aea9af-99c5-4ddf-be07-15aacc491017" />
 <img src="https://github.com/user-attachments/assets/796f6173-a3fe-42d7-844a-395fa66bb7c0" />
 <img src="https://github.com/user-attachments/assets/a1315e6f-4d48-42a8-a612-b18f4b9ff6e3" />
 <br>
-Imoveis disponiveis e Lazer e localização 
+Ao acessar a página de imóveis, você encontrará diversas opções disponíveis, com informações sobre metragem, número de banheiros, quartos e vagas. Ao clicar em um imóvel, você poderá visualizar detalhes adicionais, incluindo características exclusivas de cada propriedade, opções de lazer disponíveis, uma breve descrição do imóvel e sua localização. Logo abaixo, você também encontrará outras oportunidades na região. Aproveite para explorar!
 <hr>
 
 <img src="https://github.com/user-attachments/assets/28fb89e1-3749-4702-a8a0-ded13f19ac47" />
 <br> 
-Login
+Aqui, você encontrará a área de login, onde poderá inserir seu usuário e senha para acessar o sistema da Bird. Estamos felizes em tê-lo conosco!
 <hr>
 
 <img src="https://github.com/user-attachments/assets/6c5c0f82-1c1e-443e-83a5-3d3bba52ce45" />
 <br>
-tela de investimento 
+No topo, temos um painel com um resumo do seu portfólio, mostrando o valor total da conta, o valor total investido.
+
+Logo Abaixo, um espaço para realizar transações, onde você pode comprar ou vender ativos com apenas alguns cliques, além de definir alertas de preço para que você seja notificado quando um ativo atingir um valor específico.
+
+E no rodapé, uma seção dedicada a gráficos interativos, onde você pode visualizar o desempenho dos seus investimentos ao longo do tempo, com opções para filtrar por períodos específicos, nesta caso de ano.
+
+E, claro, tudo isso com um design amigável e cores agradáveis, tornando a experiência de investimento não apenas informativa, mas também agradável!
 <hr>
 
 <img src="https://github.com/user-attachments/assets/589b9c2f-ed91-4624-a87f-fc0061c64098" />
 <img src="https://github.com/user-attachments/assets/a504fe7c-7cd1-4052-9eb5-43d6dfb1964e" />
 <br>
-FeedBack 
-
+Aqui está a área onde você pode compartilhar seu feedback, que é muito importante para nós. Agradecemos sua contribuição!
 
 [Link Bird Invest - Desktop ](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=4015-304&t=oAt0TfVhXwNENcvz-1)
 
