@@ -66,7 +66,7 @@ O sistema valida as informações.
 O sistema cria a conta e envia a confirmação.
 
 Fluxo Alternativo:
-4a. Se os dados forem inválidos, o sistema exibe uma mensagem de erro e solicita correção.
+Se os dados forem inválidos, o sistema exibe uma mensagem de erro e solicita correção.
 Exceções: Falha no servidor, CPF/CNPJ já cadastrado.
 Pós-condição: Conta criada e pronta para uso.
 <hr>
@@ -85,7 +85,7 @@ O sistema exclui a conta.
 O sistema exibe a confirmação da exclusão.
 
 Fluxo Alternativo:
-2a. Se houver saldo ou investimentos ativos, o sistema impede a exclusão e informa o motivo.
+Se houver saldo ou investimentos ativos, o sistema impede a exclusão e informa o motivo.
 Exceções: Falha no banco de dados, erro de autenticação.
 
 Pós-condição: Conta excluída com sucesso.
@@ -106,7 +106,7 @@ O sistema valida o saldo e processa a aplicação.
 O sistema confirma a aplicação e exibe os detalhes.
 
 Fluxo Alternativo:
-4a. Se o saldo for insuficiente, o sistema informa o erro e sugere um novo valor.
+Se o saldo for insuficiente, o sistema informa o erro e sugere um novo valor.
 Exceções: Erro no processamento, falha de conexão.
 
 Pós-condição: Aplicação realizada com sucesso.
@@ -128,7 +128,7 @@ O sistema transfere o valor para a conta do investidor.
 O sistema exibe a confirmação da retirada.
 
 Fluxo Alternativo:
-4a. Se o fundo tiver regras de resgate que impeçam a retirada, o sistema informa ao investidor.
+Se o fundo tiver regras de resgate que impeçam a retirada, o sistema informa ao investidor.
 Exceções: Falha no processamento, fundo com liquidez restrita.
 
 Pós-condição: Valor retirado com sucesso.
@@ -149,7 +149,7 @@ O sistema calcula o retorno estimado com base em parâmetros definidos.
 O sistema exibe os resultados da simulação.
 
 Fluxo Alternativo:
-4a. Se o valor informado for inferior ao mínimo exigido, o sistema exibe uma mensagem de erro.
+Se o valor informado for inferior ao mínimo exigido, o sistema exibe uma mensagem de erro.
 Exceções: Falha no cálculo, erro no banco de dados.
 
 Pós-condição: Simulação realizada com sucesso.
@@ -169,7 +169,7 @@ O investidor seleciona um fundo para visualizar detalhes.
 O sistema exibe informações como rentabilidade, regras e histórico.
 
 Fluxo Alternativo:
-2a. Se não houver fundos disponíveis, o sistema exibe uma mensagem informativa.
+Se não houver fundos disponíveis, o sistema exibe uma mensagem informativa.
 Exceções: Erro no carregamento dos dados.
 
 Pós-condição: Informações exibidas com sucesso.
@@ -189,7 +189,7 @@ O sistema disponibiliza o relatório para download ou envio por e-mail.
 O investidor visualiza o relatório.
 
 Fluxo Alternativo:
-3a. Se não houver relatórios disponíveis, o sistema informa ao investidor.
+Se não houver relatórios disponíveis, o sistema informa ao investidor.
 Exceções: Falha no envio do relatório, erro de autenticação.
 
 Pós-condição: Relatório entregue ao investidor.
@@ -208,7 +208,7 @@ O sistema exibe um painel com os investimentos ativos.
 O investidor pode visualizar gráficos e projeções de rentabilidade.
 
 Fluxo Alternativo:
-2a. Se o investidor não tiver aplicações ativas, o sistema exibe uma mensagem informativa.
+Se o investidor não tiver aplicações ativas, o sistema exibe uma mensagem informativa.
 Exceções: Erro na exibição dos dados, falha na conexão.
 
 Pós-condição: Informações de rendimento exibidas corretamente.
@@ -230,7 +230,7 @@ O sistema processa os dados e gera o relatório.
 O sistema disponibiliza o relatório para download ou visualização.
 
 Fluxo Alternativo:
-4a. Se não houver dados suficientes para o período selecionado, o sistema informa ao administrador.
+Se não houver dados suficientes para o período selecionado, o sistema informa ao administrador.
 Exceções: Falha no processamento dos dados, erro no banco de dados.
 Pós-condição: Relatório gerado e disponível para consulta.
 <hr>
@@ -252,7 +252,7 @@ O administrador aprova ou rejeita o pagamento.
 O sistema confirma a decisão e atualiza o status do pagamento.
 
 Fluxo Alternativo:
-5a. Se houver inconsistências na transação, o administrador pode solicitar mais informações antes de validar.
+Se houver inconsistências na transação, o administrador pode solicitar mais informações antes de validar.
 Exceções: Falha na comunicação com o sistema bancário, erro ao acessar os dados do pagamento.
 
 Pós-condição: Pagamento validado e atualizado no sistema.
@@ -274,7 +274,7 @@ Se não houver impedimentos, o administrador confirma o fechamento.
 O sistema fecha o fundo e notifica os investidores.
 
 Fluxo Alternativo:
-4a. Se houver aplicações em aberto, o sistema impede o fechamento e exibe uma mensagem.
+Se houver aplicações em aberto, o sistema impede o fechamento e exibe uma mensagem.
 Exceções: Falha no banco de dados, erro na comunicação com os investidores.
 
 Pós-condição: Fundo fechado com sucesso e investidores notificados.
@@ -296,7 +296,7 @@ O sistema valida as informações.
 O sistema cria o fundo e disponibiliza para os investidores.
 
 Fluxo Alternativo:
-4a. Se houver erros nos dados informados, o sistema solicita correções.
+Se houver erros nos dados informados, o sistema solicita correções.
 Exceções: Falha no banco de dados, erro de autenticação.
 
 Pós-condição: Fundo criado e disponível para aplicações.
@@ -316,7 +316,7 @@ O administrador seleciona o relatório e confirma a publicação.
 O sistema torna o relatório acessível aos investidores e stakeholders.
 
 Fluxo Alternativo:
-3a. Se o relatório estiver incompleto ou inválido, o sistema impede a publicação.
+Se o relatório estiver incompleto ou inválido, o sistema impede a publicação.
 Exceções: Falha no sistema, erro no formato do relatório.
 Pós-condição: Relatório publicado e disponível para consulta.
 <hr>
@@ -335,7 +335,7 @@ O administrador pode buscar um investidor específico.
 O sistema exibe os detalhes do investidor, como aplicações, perfil de investimento e movimentações.
 
 Fluxo Alternativo:
-3a. Se o investidor não for encontrado, o sistema exibe uma mensagem informativa.
+Se o investidor não for encontrado, o sistema exibe uma mensagem informativa.
 Exceções: Falha no banco de dados, erro ao carregar informações.
 
 Pós-condição: Informações dos clientes acessadas com sucesso.
@@ -355,7 +355,7 @@ O stakeholder pode selecionar um fundo para visualizar detalhes.
 O sistema exibe as informações sobre o fundo, como rentabilidade, liquidez e regras.
 
 Fluxo Alternativo:
-2a. Se não houver fundos disponíveis, o sistema exibe uma mensagem informativa.
+Se não houver fundos disponíveis, o sistema exibe uma mensagem informativa.
 Exceções: Falha na consulta dos dados, erro no carregamento das informações.
 
 Pós-condição: Informações sobre os fundos visualizadas com sucesso.
@@ -375,7 +375,7 @@ O stakeholder seleciona um relatório para visualizar.
 O sistema exibe o relatório com as informações detalhadas.
 
 Fluxo Alternativo:
-2a. Se não houver relatórios disponíveis, o sistema exibe uma mensagem informativa.
+Se não houver relatórios disponíveis, o sistema exibe uma mensagem informativa.
 Exceções: Falha na geração do relatório, erro ao carregar os dados.
 
 Pós-condição: Relatório acessado com sucesso.
@@ -396,7 +396,7 @@ O sistema registra a solicitação e a encaminha para análise.
 O sistema notifica o stakeholder quando houver uma resposta disponível.
 
 Fluxo Alternativo:
-3a. Se o formulário estiver incompleto, o sistema solicita correção antes do envio.
+Se o formulário estiver incompleto, o sistema solicita correção antes do envio.
 Exceções: Falha na comunicação com a equipe de suporte, erro no banco de dados.
 Pós-condição: Solicitação registrada e aguardando resposta.
 <hr>
@@ -416,7 +416,7 @@ O sistema exibe a lista de notificações pendentes.
 O stakeholder pode visualizar detalhes das notificações.
 
 Fluxo Alternativo:
-2a. Se não houver notificações pendentes, o sistema informa o stakeholder.
+Se não houver notificações pendentes, o sistema informa o stakeholder.
 Exceções: Falha no envio de notificações, erro ao acessar o banco de dados.
 
 Pós-condição: Notificações recebidas e visualizadas com sucesso.
