@@ -46,6 +46,34 @@ Prototipação:
 3. Façam essa atividade utilizando a ferramenta Figma;
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
+<img src="https://github.com/user-attachments/assets/4f0da4a7-2a68-4573-8ccc-394acc618866" />
+<br>
+Home Page
+<hr>
+
+<img src="https://github.com/user-attachments/assets/d6aea9af-99c5-4ddf-be07-15aacc491017" />
+<img src="https://github.com/user-attachments/assets/796f6173-a3fe-42d7-844a-395fa66bb7c0" />
+<img src="https://github.com/user-attachments/assets/a1315e6f-4d48-42a8-a612-b18f4b9ff6e3" />
+<br>
+Imoveis disponiveis e Lazer e localização 
+<hr>
+
+<img src="https://github.com/user-attachments/assets/28fb89e1-3749-4702-a8a0-ded13f19ac47" />
+<br> 
+Login
+<hr>
+
+<img src="https://github.com/user-attachments/assets/6c5c0f82-1c1e-443e-83a5-3d3bba52ce45" />
+<br>
+tela de investimento 
+<hr>
+
+<img src="https://github.com/user-attachments/assets/589b9c2f-ed91-4624-a87f-fc0061c64098" />
+<img src="https://github.com/user-attachments/assets/a504fe7c-7cd1-4052-9eb5-43d6dfb1964e" />
+<br>
+FeedBack 
+
+
 [Link Bird Invest - Desktop ](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=4015-304&t=oAt0TfVhXwNENcvz-1)
 
 [Link Bird Invest - Mobile ](https://www.figma.com/proto/vLT2rHT3OlrRJV4HMYKgwS/%5BBIRD-INVEST%5D?node-id=52-2&t=oAt0TfVhXwNENcvz-1)
