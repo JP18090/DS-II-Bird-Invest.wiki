@@ -3,39 +3,50 @@ Modelo de Domínio:
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 <hr> 
-<p> A modelagem do diagrama foi realizada com base em conceitos de modelagem de classes e relacionamentos UML, utilizando padrões de análise comuns em sistemas financeiros e de investimentos. Seguem as principais características da modelagem:
+<p> ### **Análise da Modelagem do Novo Diagrama**
+
+A modelagem do diagrama reflete um sistema financeiro baseado em investimentos, utilizando conceitos de UML para representar classes e seus relacionamentos. A estrutura foi construída com base em padrões de análise comuns e inferências a partir dos casos de uso.
+
+---
 
 ### **1. Padrões de Análise Utilizados**
-- **Relacionamentos de agregação e composição**:  
-  - A classe `Fundolmobilario` está associada a `Stakeholder` em um relacionamento de composição (preenchido com losango), indicando que um fundo imobiliário é criado por um stakeholder e depende dele para existir.
-  - A relação entre `Conta` e `Investidor` é uma agregação, indicando que um investidor pode ter várias contas, mas uma conta pode existir sem um investidor específico.
+- **Relacionamentos entre entidades principais**:
+  - `Investidor` está diretamente associado a `Conta`, indicando que cada investidor possui uma conta para gerenciar seus investimentos.
+  - `Investidor` aplica valores em `FundoImobiliario`, que é a principal estrutura de investimento do sistema.
+  - `FundoImobiliario` gera `Renda`, representando o retorno sobre o investimento.
+  - `Investidor` recebe `Relatórios`, que auxiliam no monitoramento de seus investimentos.
 
-- **Generalização e especialização:**  
-  - Não há explicitamente herança no modelo, mas algumas entidades desempenham papéis distintos dentro do sistema.
+- **Relacionamentos de agregação e composição**:
+  - A relação entre `FundoImobiliario` e `AdminFundos` indica que os administradores gerenciam um ou mais fundos, o que sugere um vínculo administrativo forte.
+  - `Notificacao` tem uma relação com `Investidor`, possivelmente servindo como um alerta de mudanças em seus investimentos.
 
-- **Relacionamentos entre entidades principais:**  
-  - A classe `Investidor` tem uma relação direta com `Conta`, `Renda` e `Relatório`, representando a aplicação de fundos e a recepção de informações financeiras.
-  - A classe `Pagamento` está associada a `AdminFundos`, que tem a responsabilidade de validar os pagamentos, garantindo uma hierarquia administrativa na aplicação.
+- **Generalização e especialização**:
+  - Assim como no diagrama anterior, não há uso explícito de herança, mas algumas entidades desempenham papéis administrativos distintos (`AdminFundos` e `Investidor`).
+
+---
 
 ### **2. Baseado em Casos de Uso**
-- **Processo de aplicação e retirada de fundos**  
-  - A classe `Investidor` aplica dinheiro em `FundoImobiliario`, gerando `Renda`.  
-  - O investidor pode resgatar fundos (`ResgatarFundos`), o que aumenta o saldo da sua `Conta`.  
-  - O `Comprovante` é gerado, representando a finalização da transação.
+- **Processo de Aplicação e Recebimento de Renda**  
+  - `Investidor` aplica dinheiro em um `FundoImobiliario`, que por sua vez gera `Renda`.  
+  - Essa renda pode ser consultada através de relatórios (`Relatorio`), fornecendo transparência ao investidor.  
 
-- **Geração e validação de relatórios**  
-  - O `Investidor` recebe relatórios financeiros (`Relatório`).  
-  - `AdminFundos` tem o papel de validar pagamentos (`Pagamento`), garantindo que os fundos sejam processados corretamente.  
+- **Administração de Fundos**  
+  - `AdminFundos` é responsável por gerenciar `FundoImobiliario`, garantindo o funcionamento adequado dos investimentos.  
 
-- **Monitoramento de fundos e notificações**  
-  - `Stakeholder` monitora os `Relatórios`, permitindo o acompanhamento do desempenho dos fundos.  
-  - `Stakeholder` recebe `Notificacoes`, representando um mecanismo de alerta sobre movimentações relevantes.
+- **Gerenciamento de Conta e Notificações**  
+  - `Investidor` está associado a `Conta`, que armazena seus dados pessoais e saldo.  
+  - `Notificacao` é gerada a partir do `FundoImobiliario`, possivelmente para alertar sobre eventos financeiros relevantes.  
+
+---
 
 ### **3. Modificações e Decisões de Modelagem**
-- O relacionamento entre `ResgatarFundos` e `Comprovante` é representado com uma linha tracejada, sugerindo que o vínculo pode ser opcional ou baseado em regras de negócio.
-- O relacionamento entre `Pagamento` e `AdminFundos` foi modelado de forma a garantir que cada pagamento seja validado por pelo menos um administrador de fundos.
+- O relacionamento entre `Renda` e `FundoImobiliario` é representado com uma linha tracejada, sugerindo que o vínculo pode ser baseado em regras de negócio e não estritamente obrigatório.  
+- A relação entre `AdminFundos` e `FundoImobiliario` foi modelada para garantir que cada fundo imobiliário tenha pelo menos um administrador responsável.  
+- `Relatorio` e `Notificacao` são modelados como mecanismos auxiliares para acompanhamento e transparência dos investimentos.  
 
-A modelagem reflete um fluxo lógico baseado em operações financeiras, buscando garantir consistência entre os processos de aplicação, retirada e validação de fundos. </p>
+---
+
+A modelagem mantém um fluxo lógico coerente, enfatizando a interação entre investidores, fundos e administração. O diagrama reflete um sistema bem estruturado para gerenciamento de investimentos e acompanhamento de resultados.</p>
 
 <img weigth="1132" height="583" src="https://github.com/user-attachments/assets/c5a684b2-c194-4b0d-8cf7-43584e65a821"/>
 <hr>
