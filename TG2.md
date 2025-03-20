@@ -48,7 +48,7 @@ A modelagem do diagrama reflete um sistema financeiro baseado em investimentos, 
 
 A modelagem mantém um fluxo lógico coerente, enfatizando a interação entre investidores, fundos e administração. O diagrama reflete um sistema bem estruturado para gerenciamento de investimentos e acompanhamento de resultados.</p>
 
-<img weigth="1132" height="583" src="https://github.com/user-attachments/assets/c5a684b2-c194-4b0d-8cf7-43584e65a821"/>
+<img weigth="1132" height="563" src="https://github.com/user-attachments/assets/c5a684b2-c194-4b0d-8cf7-43584e65a821"/>
 <hr>
 
 Prototipação:
