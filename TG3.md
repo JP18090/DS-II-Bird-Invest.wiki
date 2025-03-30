@@ -1,9 +1,11 @@
 # **Especificação de Requisitos – Sistema de Investimentos Imobiliários BIRD**  
 
+### Histórico de Revisões
+<img src="https://github.com/user-attachments/assets/15853d34-143f-46e6-8bc2-977bb6ee6000"/>
+ 
+---
 ## **1. Introdução**  
 Este documento é o repositório de todos os requisitos funcionais, não funcionais e regras de negócio para o desenvolvimento do sistema de investimentos imobiliários BIRD.  
-
----
 
 ## **2. Requisitos Funcionais**  
 
