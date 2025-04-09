@@ -66,9 +66,6 @@ O administrador seleciona a opção de validar pagamentos. O sistema solicita o 
 **RF18 (Receber Relatórios - Investidor)**  
 O investidor solicita a geração de relatório. O sistema verifica o cadastro. O sistema solicita o período. O investidor informa o período. O sistema gera e retorna o relatório.
 
-**RF20 (Gerenciar Segurança)**  
-Administrador de fundos seleciona a opção gerenciar fundos. O sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O sistema exibe as funções de gerenciar segurança. Administrador de fundos escolhe a opção que deseja. O sistema apresenta os dados necessários.
-
 ---
 
 # PRIORIDADE: BAIXA
