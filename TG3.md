@@ -9,45 +9,45 @@ Este documento é o repositório de todos os requisitos funcionais, não funcion
 
 ## **2. Requisitos Funcionais**  
 
-- Criar Conta: O usuário preenche os dados necessários (nome, e-mail, senha, cpf). O sistema valida as informações. O usuário confirma a criação da conta. O sistema registra o usuário, gera um identificador e envia uma confirmação.
+RF01 (Criar Conta): O usuário preenche os dados necessários (nome, e-mail, senha, cpf). O sistema valida as informações. O usuário confirma a criação da conta. O sistema registra o usuário, gera um identificador e envia uma confirmação.
 
-- Apagar Conta: O usuário solicita a exclusão da conta. O sistema verifica a identidade do usuário e possíveis pendências. O usuário confirma a exclusão. O sistema remove os dados e confirma a exclusão ao usuário.
+RF02 (Apagar Conta): O usuário solicita a exclusão da conta. O sistema verifica a identidade do usuário e possíveis pendências. O usuário confirma a exclusão. O sistema remove os dados e confirma a exclusão ao usuário.
 
-- Aplicar: O investidor seleciona um fundo para aplicar. O sistema verifica saldo disponível e condições do fundo. O investidor insere o valor e confirma a aplicação. O sistema atualiza o saldo e aloca o investimento. O sistema gera um comprovante da aplicação.
+RF03 (Aplicar): O investidor seleciona um fundo para aplicar. O sistema verifica saldo disponível e condições do fundo. O investidor insere o valor e confirma a aplicação. O sistema atualiza o saldo e aloca o investimento. O sistema gera um comprovante da aplicação.
 
-- Retirar Aplicação: O investidor seleciona um fundo para venda. O sistema valida. O investidor insere o valor a resgatar e confirma a transação. O sistema atualiza o saldo e transfere o valor para a conta escolhida. O sistema gera um comprovante.
+RF04 (Retirar Aplicação): O investidor seleciona um fundo para venda. O sistema valida. O investidor insere o valor a resgatar e confirma a transação. O sistema atualiza o saldo e transfere o valor para a conta escolhida. O sistema gera um comprovante.
 
-- Abrir Fundo: O administrador seleciona uma opção para criar um novo fundo de investimento. O sistema solicita as informações do fundo (nome, categoria, regras de aplicação, taxas, etc.). O administrador preenche os dados e confirma a criação. O sistema valida as informações e registra o fundo. O sistema disponibiliza o fundo para investimentos. O sistema gera uma confirmação de abertura do fundo.
+RF05 (Abrir Fundo): O administrador seleciona uma opção para criar um novo fundo de investimento. O sistema solicita as informações do fundo (nome, categoria, regras de aplicação, taxas, etc.). O administrador preenche os dados e confirma a criação. O sistema valida as informações e registra o fundo. O sistema disponibiliza o fundo para investimentos. O sistema gera uma confirmação de abertura do fundo.
 
-- Fechar Fundo: O administrador seleciona um fundo para fechar. O sistema verifica se há investidores ativos e notifica sobre o encerramento. O administrador confirma o fechamento do fundo. O sistema processa o resgate automático de investimentos ativos. O sistema atualiza os saldos dos investidores e transfere os valores correspondentes. O sistema registra o fechamento e remove o fundo da lista de investimentos disponíveis. O sistema gera um comprovante de encerramento do fundo.
+RF06 (Fechar Fundo): O administrador seleciona um fundo para fechar. O sistema verifica se há investidores ativos e notifica sobre o encerramento. O administrador confirma o fechamento do fundo. O sistema processa o resgate automático de investimentos ativos. O sistema atualiza os saldos dos investidores e transfere os valores correspondentes. O sistema registra o fechamento e remove o fundo da lista de investimentos disponíveis. O sistema gera um comprovante de encerramento do fundo.
 
-- Consultar Fundos: O Sistema solicita os dados do envolvido. O envolvido entra com os dados. O envolvido vai até a seção de fundos. O sistema mostra a lista fundos disponíveis. O envolvido seleciona um fundo específico para ver detalhes. O sistema exibe informações do fundo.
+RF07 (Consultar Fundos - Envolvido): O sistema solicita os dados do envolvido. O envolvido entra com os dados. O envolvido vai até a seção de fundos. O sistema mostra a lista de fundos disponíveis. O envolvido seleciona um fundo específico para ver detalhes. O sistema exibe informações do fundo.
 
-- Receber Relatórios: O envolvido loga no sistema. O envolvido acessa o monitoramento dos relatórios. O sistema mostra quais relatórios estão disponíveis . O envolvido escolhe um relatório para ver. O sistema mostra o relatório selecionado.
+RF08 (Receber Relatórios - Envolvido): O envolvido loga no sistema. O envolvido acessa o monitoramento dos relatórios. O sistema mostra quais relatórios estão disponíveis. O envolvido escolhe um relatório para ver. O sistema mostra o relatório selecionado.
 
-- Receber Notificações: O sistema identifica e verifica se há algum evento ou atualização importante para o usuário. O sistema envia uma notificação. O usuário recebe e visualiza a notificação.
+RF09 (Receber Notificações): O sistema identifica e verifica se há algum evento ou atualização importante para o usuário. O sistema envia uma notificação. O usuário recebe e visualiza a notificação.
 
-- Solicitar Informações: O envolvido se loga. O envolvido vai até a seção de suporte. O envolvido preenche um formulário. O sistema envia a solicitação para a equipe de suporte. A equipe atende ao chamado.
+RF10 (Solicitar Informações): O envolvido se loga. O envolvido vai até a seção de suporte. O envolvido preenche um formulário. O sistema envia a solicitação para a equipe de suporte. A equipe atende ao chamado.
 
-- Gerar Relatórios:Administrador de fundos seleciona a opção gerar relatórios. Sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O Sistema solicita informações do cliente possuidor da carteira de investimentos. Administrador de fundos entra com as informações. O Sistema gera relatório dos investimentos.
+RF11 (Gerar Relatórios): O administrador de fundos seleciona a opção gerar relatórios. O sistema solicita código de acesso do administrador. O administrador entra com seu código. O sistema solicita informações do cliente possuidor da carteira de investimentos. O administrador fornece os dados. O sistema gera o relatório.
 
-- Gerenciar Fundos:Administrador de fundos seleciona a opção gerenciar fundos de investimentos. O Sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O Sistema exibe as funções de gerenciamento de fundos de investimento. Administrador de fundos escolhe a opção que deseja. O Sistema apresenta os dados necessários.
+RF12 (Gerenciar Fundos): O administrador seleciona a opção de gerenciar fundos. O sistema solicita código de acesso. O administrador fornece o código. O sistema exibe as funcionalidades de gerenciamento. O administrador escolhe a opção desejada. O sistema apresenta os dados necessários.
 
-- Atualizar Carteira de Investimentos: Administrador de fundos seleciona a opção atualizar carteira de investimento. O Sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O Sistema solicita informações do cliente possuidor da carteira de investimentos. Administrador de fundos entra com as informações. O Sistema exibe as funções de atualizar carteira de investimentos. Administrador de fundos escolhe a opção que deseja. O Sistema apresenta os dados necessários.
+RF13 (Atualizar Carteira de Investimentos): O administrador seleciona a opção atualizar carteira. O sistema solicita código de acesso. O administrador fornece o código. O sistema solicita informações do cliente. O administrador fornece os dados. O sistema exibe as funções de atualização. O administrador escolhe a ação desejada. O sistema apresenta os dados necessários.
 
-- Gerenciar Segurança: Administrador de fundos seleciona a opção gerenciar fundos. O Sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O Sistema exibe as funções de gerenciar segurança. Administrador de fundos escolhe a opção que deseja. O Sistema apresenta os dados necessários.
+RF14 (Gerenciar Segurança): O administrador seleciona a opção gerenciar segurança. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as funcionalidades disponíveis. O administrador escolhe a desejada. O sistema apresenta os dados necessários.
 
-- Acompanhar Cliente: Administrador de fundos seleciona a opção acompanhar Cliente. O Sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O Sistema cria votações
+RF15 (Acompanhar Cliente): O administrador seleciona a opção acompanhar cliente. O sistema solicita o código de acesso. O administrador fornece o código. O sistema cria votações.
 
-- Validar Pagamentos: Administrador de fundos seleciona a opção gerenciar pagamentos. O Sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O Sistema exibe as funções de gerenciamento pagamentos. Administrador de fundos escolhe a opção que deseja. O Sistema apresenta os dados necessários.
+RF16 (Validar Pagamentos): O administrador seleciona a opção de validar pagamentos. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as opções. O administrador escolhe a desejada. O sistema apresenta os dados.
 
-- Simular Investimento :O investidor escolhe a opção de simular seu investimento. O sistema solicita qual investimento vai ser simulado. O investidor indica o investimento de sua escolha. O sistema verifica as informações do investimento. O sistema faz a simulação.
+RF17 (Simular Investimento): O investidor escolhe a opção de simular investimento. O sistema solicita qual investimento será simulado. O investidor informa. O sistema verifica as informações. O sistema realiza a simulação.
 
-- Acompanhar Rentabilidade: O investidor solicita a opção de acompanhar sua rentabilidade. O sistema verifica se o investidor é cadastrado. O sistema devolve ao investidor sua rentabilidade.
+RF18 (Acompanhar Rentabilidade): O investidor escolhe a opção de acompanhar a rentabilidade. O sistema verifica o cadastro do investidor. O sistema retorna os dados da rentabilidade.
 
-- Receber Relatórios: O investidor solicita a opção de gerar relatórios. O sistema verifica se o investidor é cadastrado. O sistema pergunta ao investidor qual o período para gerar o relatório. O investidor escolhe o período. O sistema devolve um relatório da atividade da conta nesse período.
+RF19 (Receber Relatórios - Investidor): O investidor solicita a geração de relatório. O sistema verifica o cadastro. O sistema solicita o período. O investidor informa o período. O sistema gera e retorna o relatório.
 
-- Consultar Fundos :O investidor solicita a opção de consultar fundos. O sistema verifica se o investidor é cadastrado. O sistema devolve ao investidor seus fundos.
+RF20 (Consultar Fundos - Investidor): O investidor solicita a consulta de fundos. O sistema verifica o cadastro. O sistema apresenta os fundos disponíveis ao investidor.
 
 ## **3. Requisitos Não Funcionais**  
 
