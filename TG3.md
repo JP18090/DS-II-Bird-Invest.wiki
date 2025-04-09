@@ -9,6 +9,7 @@ Este documento é o repositório de todos os requisitos funcionais, não funcion
 
 ## **2. Requisitos Funcionais**  
 
+PRIORIDADE: ALTA
 RF01 (Criar Conta) | PRIORIDADE: ALTA
 O usuário preenche os dados necessários (nome, e-mail, senha, cpf). O sistema valida as informações. O usuário confirma a criação da conta. O sistema registra o usuário, gera um identificador e envia uma confirmação.
 
@@ -21,6 +22,16 @@ O investidor seleciona um fundo para aplicar. O sistema verifica saldo disponív
 RF04 (Retirar Aplicação) | PRIORIDADE: ALTA
 O investidor seleciona um fundo para venda. O sistema valida. O investidor insere o valor a resgatar e confirma a transação. O sistema atualiza o saldo e transfere o valor para a conta escolhida. O sistema gera um comprovante.
 
+RF16 (Simular Investimento) | PRIORIDADE: ALTA
+O investidor escolhe a opção de simular investimento. O sistema solicita qual investimento será simulado. O investidor informa. O sistema verifica as informações. O sistema realiza a simulação.
+
+RF17 (Acompanhar Rentabilidade) | PRIORIDADE: ALTA
+O investidor escolhe a opção de acompanhar a rentabilidade. O sistema verifica o cadastro do investidor. O sistema retorna os dados da rentabilidade.
+
+RF19 (Consultar Fundos - Investidor) | PRIORIDADE: ALTA
+O investidor solicita a consulta de fundos. O sistema verifica o cadastro. O sistema apresenta os fundos disponíveis ao investidor.
+
+PRIORIDADE: MÉDIA
 RF05 (Abrir Fundo) | PRIORIDADE: MÉDIA
 O administrador seleciona uma opção para criar um novo fundo de investimento. O sistema solicita as informações do fundo (nome, categoria, regras de aplicação, taxas, etc.). O administrador preenche os dados e confirma a criação. O sistema valida as informações e registra o fundo. O sistema disponibiliza o fundo para investimentos. O sistema gera uma confirmação de abertura do fundo.
 
@@ -36,9 +47,6 @@ O envolvido loga no sistema. O envolvido acessa o monitoramento dos relatórios.
 RF09 (Receber Notificações) | PRIORIDADE: MÉDIA
 O sistema identifica e verifica se há algum evento ou atualização importante para o usuário. O sistema envia uma notificação. O usuário recebe e visualiza a notificação.
 
-RF10 (Solicitar Informações) | PRIORIDADE: BAIXA
-O envolvido se loga. O envolvido vai até a seção de suporte. O envolvido preenche um formulário. O sistema envia a solicitação para a equipe de suporte. A equipe atende ao chamado.
-
 RF11 (Gerar Relatórios) | PRIORIDADE: MÉDIA
 O administrador de fundos seleciona a opção gerar relatórios. O sistema solicita código de acesso do administrador. O administrador entra com seu código. O sistema solicita informações do cliente possuidor da carteira de investimentos. O administrador fornece os dados. O sistema gera o relatório.
 
@@ -48,23 +56,21 @@ O administrador seleciona a opção de gerenciar fundos. O sistema solicita cód
 RF13 (Atualizar Carteira de Investimentos) | PRIORIDADE: MÉDIA
 O administrador seleciona a opção atualizar carteira. O sistema solicita código de acesso. O administrador fornece o código. O sistema solicita informações do cliente. O administrador fornece os dados. O sistema exibe as funções de atualização. O administrador escolhe a ação desejada. O sistema apresenta os dados necessários.
 
-RF14 (Acompanhar Cliente) | PRIORIDADE: BAIXA
-O administrador seleciona a opção acompanhar cliente. O sistema solicita o código de acesso. O administrador fornece o código. O sistema cria votações.
-
 RF15 (Validar Pagamentos) | PRIORIDADE: MÉDIA
 O administrador seleciona a opção de validar pagamentos. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as opções. O administrador escolhe a desejada. O sistema apresenta os dados.
-
-RF16 (Simular Investimento) | PRIORIDADE: ALTA
-O investidor escolhe a opção de simular investimento. O sistema solicita qual investimento será simulado. O investidor informa. O sistema verifica as informações. O sistema realiza a simulação.
-
-RF17 (Acompanhar Rentabilidade) | PRIORIDADE: ALTA
-O investidor escolhe a opção de acompanhar a rentabilidade. O sistema verifica o cadastro do investidor. O sistema retorna os dados da rentabilidade.
 
 RF18 (Receber Relatórios - Investidor) | PRIORIDADE: MÉDIA
 O investidor solicita a geração de relatório. O sistema verifica o cadastro. O sistema solicita o período. O investidor informa o período. O sistema gera e retorna o relatório.
 
-RF19 (Consultar Fundos - Investidor) | PRIORIDADE: ALTA
-O investidor solicita a consulta de fundos. O sistema verifica o cadastro. O sistema apresenta os fundos disponíveis ao investidor.
+RF20 (Gerenciar Segurança) | PRIORIDADE: MÉDIA
+Administrador de fundos seleciona a opção gerenciar fundos. O sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O sistema exibe as funções de gerenciar segurança. Administrador de fundos escolhe a opção que deseja. O sistema apresenta os dados necessários.
+
+PRIORIDADE: BAIXA
+RF10 (Solicitar Informações) | PRIORIDADE: BAIXA
+O envolvido se loga. O envolvido vai até a seção de suporte. O envolvido preenche um formulário. O sistema envia a solicitação para a equipe de suporte. A equipe atende ao chamado.
+
+RF14 (Acompanhar Cliente) | PRIORIDADE: BAIXA
+O administrador seleciona a opção acompanhar cliente. O sistema solicita o código de acesso. O administrador fornece o código. O sistema cria votações.
 
 ## **3. Requisitos Não Funcionais**  
 
