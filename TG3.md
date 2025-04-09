@@ -82,57 +82,61 @@ O administrador seleciona a opção acompanhar cliente. O sistema solicita o có
 
 Os requisitos não funcionais descrevem restrições e características do sistema.  
 
-PRIORIDADE: ALTA
-RNF01 (Processamento Simultâneo)
+# PRIORIDADE: ALTA
+
+**RNF01 (Desempenho - Transações Simultâneas)**  
 O sistema deve processar pelo menos 100 transações simultâneas sem degradação.
 
-RNF02 (Tempo de Resposta)
+**RNF02 (Desempenho - Tempo de Resposta)**  
 O tempo de resposta para operações comuns deve ser de no máximo 2 segundos.
 
-RNF03 (Escalabilidade Anual)
+**RNF03 (Escalabilidade)**  
 O sistema deve ser escalável para suportar um aumento de 50% no número de usuários por ano.
 
-RNF04 (Autenticação em Dois Fatores)
+**RNF04 (Autenticação de Administradores)**  
 Implementação de autenticação em dois fatores para administradores.
 
-RNF05 (Criptografia de Comunicação)
+**RNF05 (Criptografia de Comunicações)**  
 Todas as comunicações devem ser criptografadas.
 
-RNF06 (Armazenamento Seguro de Dados)
+**RNF06 (Armazenamento Seguro de Dados)**  
 Os dados dos usuários devem ser armazenados de forma segura e sigilosa.
 
-RNF07 (Logs e Auditoria)
+**RNF07 (Logs e Auditoria)**  
 Deve haver um sistema de logs e auditoria para rastrear alterações críticas.
 
-RNF08 (Backup Automático)
+**RNF08 (Backup Diário)**  
 Backup automático diário para evitar perda de dados.
 
-RNF09 (Alta Disponibilidade)
+**RNF09 (Alta Disponibilidade)**  
 O sistema deve funcionar 99,9% do tempo sem falhas.
 
-RNF10 (Recuperação de Falha)
+**RNF10 (Recuperação de Falhas)**  
 Implementação de recuperação automática em caso de falha.
 
-PRIORIDADE: MÉDIA
-RNF11 (Diretrizes de UX/UI)
+---
+
+# PRIORIDADE: MÉDIA
+
+**RNF11 (Usabilidade - Navegação Intuitiva)**  
 O sistema deve seguir diretrizes de UX/UI para fácil navegação.
 
-RNF12 (Interface Responsiva)
+**RNF12 (Responsividade)**  
 Interface responsiva para dispositivos móveis e desktops.
 
-RNF13 (Modo Noturno e Acessibilidade Visual)
+**RNF13 (Acessibilidade Visual)**  
 Suporte para modo noturno e opções de acessibilidade para usuários com deficiência visual.
 
-RNF14 (Ajuste de Cores para Daltonismo)
+**RNF14 (Ajustes para Daltonismo)**  
 O sistema deve possuir um design (modo) para ajustes de cores para daltonismo.
 
-RNF15 (Compatibilidade entre Navegadores)
+**RNF15 (Compatibilidade com Navegadores)**  
 Compatibilidade com os principais navegadores (Chrome, Firefox, Edge, Safari).
 
-RNF16 (Integração com APIs Bancárias)
+**RNF16 (Integração com APIs Bancárias)**  
 Integração com APIs bancárias para consulta de saldo e transações.
 
-RNF17 (Estrutura para IA)
+**RNF17 (Integração com IA - Futuro)**  
 Estrutura para suportar integração futura com inteligência artificial para análise de investimentos.
 
 ---
