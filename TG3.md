@@ -35,19 +35,17 @@ RF12 (Gerenciar Fundos): O administrador seleciona a opção de gerenciar fundos
 
 RF13 (Atualizar Carteira de Investimentos): O administrador seleciona a opção atualizar carteira. O sistema solicita código de acesso. O administrador fornece o código. O sistema solicita informações do cliente. O administrador fornece os dados. O sistema exibe as funções de atualização. O administrador escolhe a ação desejada. O sistema apresenta os dados necessários.
 
-RF14 (Gerenciar Segurança): O administrador seleciona a opção gerenciar segurança. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as funcionalidades disponíveis. O administrador escolhe a desejada. O sistema apresenta os dados necessários.
+RF14 (Acompanhar Cliente): O administrador seleciona a opção acompanhar cliente. O sistema solicita o código de acesso. O administrador fornece o código. O sistema cria votações.
 
-RF15 (Acompanhar Cliente): O administrador seleciona a opção acompanhar cliente. O sistema solicita o código de acesso. O administrador fornece o código. O sistema cria votações.
+RF15 (Validar Pagamentos): O administrador seleciona a opção de validar pagamentos. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as opções. O administrador escolhe a desejada. O sistema apresenta os dados.
 
-RF16 (Validar Pagamentos): O administrador seleciona a opção de validar pagamentos. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as opções. O administrador escolhe a desejada. O sistema apresenta os dados.
+RF16 (Simular Investimento): O investidor escolhe a opção de simular investimento. O sistema solicita qual investimento será simulado. O investidor informa. O sistema verifica as informações. O sistema realiza a simulação.
 
-RF17 (Simular Investimento): O investidor escolhe a opção de simular investimento. O sistema solicita qual investimento será simulado. O investidor informa. O sistema verifica as informações. O sistema realiza a simulação.
+RF17 (Acompanhar Rentabilidade): O investidor escolhe a opção de acompanhar a rentabilidade. O sistema verifica o cadastro do investidor. O sistema retorna os dados da rentabilidade.
 
-RF18 (Acompanhar Rentabilidade): O investidor escolhe a opção de acompanhar a rentabilidade. O sistema verifica o cadastro do investidor. O sistema retorna os dados da rentabilidade.
+RF18 (Receber Relatórios - Investidor): O investidor solicita a geração de relatório. O sistema verifica o cadastro. O sistema solicita o período. O investidor informa o período. O sistema gera e retorna o relatório.
 
-RF19 (Receber Relatórios - Investidor): O investidor solicita a geração de relatório. O sistema verifica o cadastro. O sistema solicita o período. O investidor informa o período. O sistema gera e retorna o relatório.
-
-RF20 (Consultar Fundos - Investidor): O investidor solicita a consulta de fundos. O sistema verifica o cadastro. O sistema apresenta os fundos disponíveis ao investidor.
+RF19 (Consultar Fundos - Investidor): O investidor solicita a consulta de fundos. O sistema verifica o cadastro. O sistema apresenta os fundos disponíveis ao investidor.
 
 ## **3. Requisitos Não Funcionais**  
 
