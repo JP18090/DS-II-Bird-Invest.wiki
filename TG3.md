@@ -61,7 +61,24 @@ O administrador seleciona a opção de gerenciar fundos. O sistema solicita cód
 O administrador seleciona a opção atualizar carteira. O sistema solicita código de acesso. O administrador fornece o código. O sistema solicita informações do cliente. O administrador fornece os dados. O sistema exibe as funções de atualização. O administrador escolhe a ação desejada. O sistema apresenta os dados necessários.
 
 **RF15 (Validar Pagamentos)**  
-O administrador seleciona a opção de validar pagamentos. O sistema solicita o código de acesso. O
+O administrador seleciona a opção de validar pagamentos. O sistema solicita o código de acesso. O administrador fornece o código. O sistema exibe as opções. O administrador escolhe a desejada. O sistema apresenta os dados.
+
+**RF18 (Receber Relatórios - Investidor)**  
+O investidor solicita a geração de relatório. O sistema verifica o cadastro. O sistema solicita o período. O investidor informa o período. O sistema gera e retorna o relatório.
+
+**RF20 (Gerenciar Segurança)**  
+Administrador de fundos seleciona a opção gerenciar fundos. O sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O sistema exibe as funções de gerenciar segurança. Administrador de fundos escolhe a opção que deseja. O sistema apresenta os dados necessários.
+
+---
+
+# PRIORIDADE: BAIXA
+
+**RF10 (Solicitar Informações)**  
+O envolvido se loga. O envolvido vai até a seção de suporte. O envolvido preenche um formulário. O sistema envia a solicitação para a equipe de suporte. A equipe atende ao chamado.
+
+**RF14 (Acompanhar Cliente)**  
+O administrador seleciona a opção acompanhar cliente. O sistema solicita o código de acesso. O administrador fornece o código. O sistema cria votações.
+
 
 
 ## **3. Requisitos Não Funcionais**  
