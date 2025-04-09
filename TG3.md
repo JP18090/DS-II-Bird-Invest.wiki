@@ -82,32 +82,58 @@ O administrador seleciona a opção acompanhar cliente. O sistema solicita o có
 
 Os requisitos não funcionais descrevem restrições e características do sistema.  
 
-### **3.1. Desempenho e Escalabilidade**  
-- O sistema deve processar pelo menos 100 transações simultâneas sem degradação.  
-- O tempo de resposta para operações comuns deve ser de no máximo 2 segundos.  
-- O sistema deve ser escalável para suportar um aumento de 50% no número de usuários por ano.  
+PRIORIDADE: ALTA
+RNF01 (Processamento Simultâneo)
+O sistema deve processar pelo menos 100 transações simultâneas sem degradação.
 
-### **3.2. Segurança**  
-- Implementação de autenticação em dois fatores para administradores.  
-- Todas as comunicações devem ser criptografadas.  
-- Os dados dos usuários devem ser armazenados de forma segura e sigilosa.  
-- Deve haver um sistema de logs e auditoria para rastrear alterações críticas.  
+RNF02 (Tempo de Resposta)
+O tempo de resposta para operações comuns deve ser de no máximo 2 segundos.
 
-### **3.3. Usabilidade e Acessibilidade**  
-- O sistema deve seguir diretrizes de UX/UI para fácil navegação.  
-- Interface responsiva para dispositivos móveis e desktops.  
-- Suporte para modo noturno e opções de acessibilidade para usuários com deficiência visual.  
-- O sistema deve possuir um design (modo) para ajustes de cores para daltonismo.  
+RNF03 (Escalabilidade Anual)
+O sistema deve ser escalável para suportar um aumento de 50% no número de usuários por ano.
 
-### **3.4. Confiabilidade e Disponibilidade**  
-- Backup automático diário para evitar perda de dados.  
-- O sistema deve funcionar 99,9% do tempo sem falhas.  
-- Implementação de recuperação automática em caso de falha.  
+RNF04 (Autenticação em Dois Fatores)
+Implementação de autenticação em dois fatores para administradores.
 
-### **3.5. Compatibilidade e Integração**  
-- Compatibilidade com os principais navegadores (Chrome, Firefox, Edge, Safari).  
-- Integração com APIs bancárias para consulta de saldo e transações.  
-- Estrutura para suportar integração futura com inteligência artificial para análise de investimentos.  
+RNF05 (Criptografia de Comunicação)
+Todas as comunicações devem ser criptografadas.
+
+RNF06 (Armazenamento Seguro de Dados)
+Os dados dos usuários devem ser armazenados de forma segura e sigilosa.
+
+RNF07 (Logs e Auditoria)
+Deve haver um sistema de logs e auditoria para rastrear alterações críticas.
+
+RNF08 (Backup Automático)
+Backup automático diário para evitar perda de dados.
+
+RNF09 (Alta Disponibilidade)
+O sistema deve funcionar 99,9% do tempo sem falhas.
+
+RNF10 (Recuperação de Falha)
+Implementação de recuperação automática em caso de falha.
+
+PRIORIDADE: MÉDIA
+RNF11 (Diretrizes de UX/UI)
+O sistema deve seguir diretrizes de UX/UI para fácil navegação.
+
+RNF12 (Interface Responsiva)
+Interface responsiva para dispositivos móveis e desktops.
+
+RNF13 (Modo Noturno e Acessibilidade Visual)
+Suporte para modo noturno e opções de acessibilidade para usuários com deficiência visual.
+
+RNF14 (Ajuste de Cores para Daltonismo)
+O sistema deve possuir um design (modo) para ajustes de cores para daltonismo.
+
+RNF15 (Compatibilidade entre Navegadores)
+Compatibilidade com os principais navegadores (Chrome, Firefox, Edge, Safari).
+
+RNF16 (Integração com APIs Bancárias)
+Integração com APIs bancárias para consulta de saldo e transações.
+
+RNF17 (Estrutura para IA)
+Estrutura para suportar integração futura com inteligência artificial para análise de investimentos.
 
 ---
 
