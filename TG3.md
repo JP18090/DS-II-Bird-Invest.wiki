@@ -9,7 +9,7 @@ Este documento é o repositório de todos os requisitos funcionais, não funcion
 
 ## **2. Requisitos Funcionais**  
 
-PRIORIDADE: ALTA
+##PRIORIDADE: ALTA
 RF01 (Criar Conta) | PRIORIDADE: ALTA
 O usuário preenche os dados necessários (nome, e-mail, senha, cpf). O sistema valida as informações. O usuário confirma a criação da conta. O sistema registra o usuário, gera um identificador e envia uma confirmação.
 
@@ -31,7 +31,7 @@ O investidor escolhe a opção de acompanhar a rentabilidade. O sistema verifica
 RF19 (Consultar Fundos - Investidor) | PRIORIDADE: ALTA
 O investidor solicita a consulta de fundos. O sistema verifica o cadastro. O sistema apresenta os fundos disponíveis ao investidor.
 
-PRIORIDADE: MÉDIA
+##PRIORIDADE: MÉDIA
 RF05 (Abrir Fundo) | PRIORIDADE: MÉDIA
 O administrador seleciona uma opção para criar um novo fundo de investimento. O sistema solicita as informações do fundo (nome, categoria, regras de aplicação, taxas, etc.). O administrador preenche os dados e confirma a criação. O sistema valida as informações e registra o fundo. O sistema disponibiliza o fundo para investimentos. O sistema gera uma confirmação de abertura do fundo.
 
@@ -65,7 +65,7 @@ O investidor solicita a geração de relatório. O sistema verifica o cadastro. 
 RF20 (Gerenciar Segurança) | PRIORIDADE: MÉDIA
 Administrador de fundos seleciona a opção gerenciar fundos. O sistema solicita código de acesso do Administrador de fundos. Administrador de fundos entra com seu código de acesso. O sistema exibe as funções de gerenciar segurança. Administrador de fundos escolhe a opção que deseja. O sistema apresenta os dados necessários.
 
-PRIORIDADE: BAIXA
+##PRIORIDADE: BAIXA
 RF10 (Solicitar Informações) | PRIORIDADE: BAIXA
 O envolvido se loga. O envolvido vai até a seção de suporte. O envolvido preenche um formulário. O sistema envia a solicitação para a equipe de suporte. A equipe atende ao chamado.
 
