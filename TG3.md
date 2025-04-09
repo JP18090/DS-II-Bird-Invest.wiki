@@ -8,6 +8,7 @@
 Este documento é o repositório de todos os requisitos funcionais, não funcionais e regras de negócio para o desenvolvimento do sistema de investimentos imobiliários BIRD.  
 
 ## **2. Requisitos Funcionais**  
+Requisitos funcionais descrevem as funcionalidades e comportamentos que o sistema deve executar, como ações, processos e interações com os usuários ou outros sistemas.
 
 # PRIORIDADE: ALTA
 
