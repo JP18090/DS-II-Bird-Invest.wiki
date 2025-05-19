@@ -4,7 +4,7 @@
 
 • Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
-# CASO DE USO ESCOLHIDO: Aplicar (Investir)
+# CASO DE USO PRINCIPAL DO SISTEMA: Aplicar (Investir)
 
 ![Capturar55](https://github.com/user-attachments/assets/9d3c92e7-7a70-491c-9816-984e480832cd)
 
