@@ -6,6 +6,8 @@
 
 ![Capturar55](https://github.com/user-attachments/assets/9d3c92e7-7a70-491c-9816-984e480832cd)
 
+Para organizar melhor o sistema, usamos uma estrutura que divide o programa em três partes, cada uma com uma função diferente: Model, View e Controller
+
 • Model (Modelo): É a parte do sistema que cuida dos dados e das regras do negócio. Tudo o que envolve armazenar informações, fazer cálculos ou validar dados acontece aqui. Ele representa o "coração" da lógica da aplicação.
 
 • View (Visão): É a interface com a qual o usuário interage, como telas e botões (por exemplo, a telaBirdInvest). Ela mostra as informações na tela e capta as ações do usuário, como cliques e preenchimento de campos. A View apenas exibe e envia essas ações para o Controller, sem tomar decisões ou processar dados.
