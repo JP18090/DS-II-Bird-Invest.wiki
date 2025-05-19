@@ -20,6 +20,7 @@ Pós-condição: Aplicação realizada com sucesso.
 # DIAGRAMA DE SEQUÊNCIA 
 ![Capturar55](https://github.com/user-attachments/assets/9d3c92e7-7a70-491c-9816-984e480832cd)
 
+# COMO OS PADRÕES FORAM APLICADOS E O MOTIVO DA SUA ULTILIZAÇÃO
 Para organizar melhor o sistema, usamos uma estrutura que divide o programa em três partes, cada uma com uma função diferente: Model, View e Controller
 
 • Model (Modelo): É a parte do sistema que cuida dos dados e das regras do negócio. Tudo o que envolve armazenar informações, fazer cálculos ou validar dados acontece aqui. Ele representa o "coração" da lógica da aplicação.
