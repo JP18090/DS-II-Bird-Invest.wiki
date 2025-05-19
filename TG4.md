@@ -5,6 +5,17 @@
 • Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
 # CASO DE USO PRINCIPAL DO SISTEMA: Aplicar (Investir)
+Caso de Uso: Aplicar
+
+Ator: Investidor
+
+Descrição: Permite ao investidor realizar uma aplicação financeira. Pré-condição: O investidor deve ter saldo disponível na conta.
+
+Fluxo Principal: O investidor acessa a opção "Aplicar". O sistema exibe os fundos disponíveis para investimento. O investidor escolhe um fundo e informa o valor. O sistema valida o saldo e processa a aplicação. O sistema confirma a aplicação e exibe os detalhes.
+
+Fluxo Alternativo: Se o saldo for insuficiente, o sistema informa o erro e sugere um novo valor. Exceções: Erro no processamento, falha de conexão.
+
+Pós-condição: Aplicação realizada com sucesso.
 
 ![Capturar55](https://github.com/user-attachments/assets/9d3c92e7-7a70-491c-9816-984e480832cd)
 
