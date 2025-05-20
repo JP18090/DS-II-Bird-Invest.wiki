@@ -1,3 +1,5 @@
+Problemática considerada:
+
 • Crie um diagrama de sequência de projeto, considerando o caso de uso principal do sistema.
 
 • Aplique padrões GRASP para definir adequadamente responsabilidades aos objetos.
@@ -20,7 +22,10 @@ Pós-condição: Aplicação realizada com sucesso.
 # DIAGRAMA DE SEQUÊNCIA 
 ![Capturar55](https://github.com/user-attachments/assets/9d3c92e7-7a70-491c-9816-984e480832cd)
 
-# COMO OS PADRÕES FORAM APLICADOS E O MOTIVO DA SUA ULTILIZAÇÃO
+---
+
+# # COMO OS PADRÕES FORAM APLICADOS E O MOTIVO DA SUA UTILIZAÇÃO
+
 Para organizar melhor o sistema, usamos uma estrutura que divide o programa em três partes, cada uma com uma função diferente: Model, View e Controller
 
 • Model (Modelo): É a parte do sistema que cuida dos dados e das regras do negócio. Tudo o que envolve armazenar informações, fazer cálculos ou validar dados acontece aqui. Ele representa o "coração" da lógica da aplicação.
@@ -29,6 +34,10 @@ Para organizar melhor o sistema, usamos uma estrutura que divide o programa em t
 
 • Controller: No sistema, o ctrTelaBirdInvest é quem faz esse papel. Ele recebe as ações da View, decide o que fazer com base nas regras do sistema e se comunica com o Model para pegar ou salvar dados. Ele é o "tradutor" entre o que o usuário faz e o que o sistema precisa executar.
 
+• Baixo Acoplamento: Esse padrão foi aplicado ao manter a View separada da lógica de negócio. A telaBirdInvest apenas envia comandos ao controlador, sem saber como o processamento é feito. Isso reduz dependências entre as partes, facilitando futuras alterações na lógica sem impactar a interface. Por exemplo, o método Aplicar() na View apenas chama o Controller, que se encarrega de exibir os fundos disponíveis (exibirFundosDisponiveis()), mantendo como o princípio GRASP indicou.
+
+• Alta Coesão: Ao mesmo tempo, cada parte do sistema foi projetada para ter responsabilidades bem definidas e agrupadas. O Controller concentra todas as ações do fluxo de investimento, como validar saldo e gerar comprovante (ValidaSaldoDisponível, gerarComprovanteInvestimento()), enquanto a View apenas exibe ou recebe dados, e o Model lida com regras e dados do investidor. Esse equilíbrio entre coesão alta e acoplamento baixo torna o sistema mais organizado e robusto.
+
 Usamos um Controller para deixar claro o que cada parte do sistema deve fazer. Ele separa a parte visual (interface) da parte que toma decisões e processa os dados (lógica de negócio). Isso ajuda a manter o sistema mais organizado, fácil de entender e de modificar no futuro. Além disso, facilita os testes e permite aproveitar partes do código em outros projetos. Como o Controller coordena tudo o que acontece entre a interface e os dados, ele também ajuda a manter a qualidade e o crescimento do sistema de forma mais controlada.
 
-
+Com a aplicação dos princípios de Baixo Acoplamento e Alta Coesão, reforçamos ainda mais essa separação de responsabilidades: reduzimos o impacto de mudanças internas entre os componentes e garantimos que cada parte do sistema seja especializada e eficiente em sua função. Esse equilíbrio entre baixo acoplamento e alta coesão é essencial para construir um sistema escalável, testável e sustentável.
