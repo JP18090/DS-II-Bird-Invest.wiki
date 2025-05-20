@@ -38,6 +38,8 @@ Para organizar melhor o sistema, usamos uma estrutura que divide o programa em t
 
 • Alta Coesão: Ao mesmo tempo, cada parte do sistema foi projetada para ter responsabilidades bem definidas e agrupadas. O Controller concentra todas as ações do fluxo de investimento, como validar saldo e gerar comprovante (ValidaSaldoDisponível, gerarComprovanteInvestimento()), enquanto a View apenas exibe ou recebe dados, e o Model lida com regras e dados do investidor. Esse equilíbrio entre coesão alta e acoplamento baixo torna o sistema mais organizado e robusto.
 
+---------- RESUMINDO ---------- 
+
 Usamos um Controller para deixar claro o que cada parte do sistema deve fazer. Ele separa a parte visual (interface) da parte que toma decisões e processa os dados (lógica de negócio). Isso ajuda a manter o sistema mais organizado, fácil de entender e de modificar no futuro. Além disso, facilita os testes e permite aproveitar partes do código em outros projetos. Como o Controller coordena tudo o que acontece entre a interface e os dados, ele também ajuda a manter a qualidade e o crescimento do sistema de forma mais controlada.
 
 Com a aplicação dos princípios de Baixo Acoplamento e Alta Coesão, reforçamos ainda mais essa separação de responsabilidades: reduzimos o impacto de mudanças internas entre os componentes e garantimos que cada parte do sistema seja especializada e eficiente em sua função. Esse equilíbrio entre baixo acoplamento e alta coesão é essencial para construir um sistema escalável, testável e sustentável.
