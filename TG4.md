@@ -25,7 +25,7 @@ Pós-condição: Aplicação realizada com sucesso.
 
 ---
 
-# # COMO OS PADRÕES GRASP FORAM APLICADOS E O MOTIVO DA SUA UTILIZAÇÃO
+# COMO OS PADRÕES GRASP FORAM APLICADOS E O MOTIVO DA SUA UTILIZAÇÃO
 
 1. Controller
 No diagrama, o princípio Controller está bem representado por ctlInvestimento, que assume a responsabilidade de coordenar a lógica do sistema em resposta às ações iniciadas pela interface gráfica (TelaBirdInvest). O ctlInvestimento se encarrega de todo o fluxo relacionado ao processo de investimento, como a busca de fundos disponíveis, criação e execução da aplicação de investimento. Essa separação de responsabilidades entre controlador segue o GRASP ao garantir que os objetos de controle encapsulem a lógica de coordenação de maneira coesa.
