@@ -25,22 +25,26 @@ Pós-condição: Aplicação realizada com sucesso.
 
 ---
 
-# # COMO OS PADRÕES FORAM APLICADOS E O MOTIVO DA SUA UTILIZAÇÃO
+# # COMO OS PADRÕES GRASP FORAM APLICADOS E O MOTIVO DA SUA UTILIZAÇÃO
 
-Para organizar melhor o sistema, usamos uma estrutura que divide o programa em três partes, cada uma com uma função diferente: Model, View e Controller
+1. Controller
+No diagrama, o princípio Controller está bem representado por ctlInvestimento, que assume a responsabilidade de coordenar a lógica do sistema em resposta às ações iniciadas pela interface gráfica (TelaBirdInvest). O ctlInvestimento se encarrega de todo o fluxo relacionado ao processo de investimento, como a busca de fundos disponíveis, criação e execução da aplicação de investimento. Essa separação de responsabilidades entre controlador segue o GRASP ao garantir que os objetos de controle encapsulem a lógica de coordenação de maneira coesa.
 
-• Model (Modelo): É a parte do sistema que cuida dos dados e das regras do negócio. Tudo o que envolve armazenar informações, fazer cálculos ou validar dados acontece aqui. Ele representa o "coração" da lógica da aplicação.
+2. Criador
+Com relação ao princípio Creator, a responsabilidade de criar a aplicação de investimento foi atribuída ao ctlInvestimento. Isso está em conformidade com o GRASP, pois esse controlador é quem possui os dados necessários para gerar o objeto, ele já recebeu o fundo escolhido, o valor e as informações do investidor. Além disso, ele será o responsável por manipular essa aplicação posteriormente, confirmando e registrando-a. Ou seja, como ctlInvestimento está intimamente ligado à criação e uso do objeto, faz sentido que ele assuma a responsabilidade de criá-lo.
 
-• View (Visão): É a interface com a qual o usuário interage, como telas e botões (por exemplo, a telaBirdInvest). Ela mostra as informações na tela e capta as ações do usuário, como cliques e preenchimento de campos. A View apenas exibe e envia essas ações para o Controller, sem tomar decisões ou processar dados.
+3. Especialista da Informação
+O princípio Especialista da Informação também foi respeitado no diagrama, uma vez que os dados são buscados diretamente pelas classes que os detêm. Por exemplo, Fundos fornece os dados sobre os investimentos disponíveis. Isso significa que cada classe é consultada apenas sobre aquilo que ela sabe, o que evita dependências desnecessárias e mantém a responsabilidade dos objetos bem delimitada.
 
-• Controller: No sistema, o ctrTelaBirdInvest é quem faz esse papel. Ele recebe as ações da View, decide o que fazer com base nas regras do sistema e se comunica com o Model para pegar ou salvar dados. Ele é o "tradutor" entre o que o usuário faz e o que o sistema precisa executar.
+4. Baixo Acoplamento
+O sistema demonstra um bom nível de baixo acoplamento, principalmente na forma como a interface TelaBirdInvest interage apenas com o controlador, sem acessar diretamente a entidade  Fundos. Essa separação entre a interface e a lógica de negócio reduz a dependência entre os componentes e facilita a manutenção e evolução do sistema.
 
-• Baixo Acoplamento: Esse padrão foi aplicado ao manter a View separada da lógica de negócio. A telaBirdInvest apenas envia comandos ao controlador, sem saber como o processamento é feito. Isso reduz dependências entre as partes, facilitando futuras alterações na lógica sem impactar a interface. Por exemplo, o método Aplicar() na View apenas chama o Controller, que se encarrega de exibir os fundos disponíveis (exibirFundosDisponiveis()), mantendo como o princípio GRASP indicou.
+5. Alta Coesão
+A alta coesão está presente na organização das responsabilidades de cada classe. A interface se limita a exibir informações e capturar entradas do usuário, o controlador cuida exclusivamente da lógica de aplicação, e a entidade modela seus próprios dados e comportamentos. Isso garante que cada classe tenha uma única razão para mudar, com foco bem definido, facilitando a legibilidade do código e a reutilização de componentes.
 
-• Alta Coesão: Ao mesmo tempo, cada parte do sistema foi projetada para ter responsabilidades bem definidas e agrupadas. O Controller concentra todas as ações do fluxo de investimento, como validar saldo e gerar comprovante (ValidaSaldoDisponível, gerarComprovanteInvestimento()), enquanto a View apenas exibe ou recebe dados, e o Model lida com regras e dados do investidor. Esse equilíbrio entre coesão alta e acoplamento baixo torna o sistema mais organizado e robusto.
 
 ---------- RESUMINDO ---------- 
 
-Usamos um Controller para deixar claro o que cada parte do sistema deve fazer. Ele separa a parte visual (interface) da parte que toma decisões e processa os dados (lógica de negócio). Isso ajuda a manter o sistema mais organizado, fácil de entender e de modificar no futuro. Além disso, facilita os testes e permite aproveitar partes do código em outros projetos. Como o Controller coordena tudo o que acontece entre a interface e os dados, ele também ajuda a manter a qualidade e o crescimento do sistema de forma mais controlada.
+Usamos um Controller para deixar claro o que cada parte do sistema deve fazer. Ele separa a parte visual (interface) da parte que toma decisões e processa os dados (lógica de negócio) e cria o objeto Aplicacao. Isso ajuda a manter o sistema mais organizado, fácil de entender e de modificar no futuro. Além disso, facilita os testes e permite aproveitar partes do código em outros projetos. Como o Controller coordena tudo o que acontece entre a interface e os dados, ele também ajuda a manter a qualidade e o crescimento do sistema de forma mais controlada.
 
 Com a aplicação dos princípios de Baixo Acoplamento e Alta Coesão, reforçamos ainda mais essa separação de responsabilidades: reduzimos o impacto de mudanças internas entre os componentes e garantimos que cada parte do sistema seja especializada e eficiente em sua função. Esse equilíbrio entre baixo acoplamento e alta coesão é essencial para construir um sistema escalável, testável e sustentável.
