@@ -20,7 +20,7 @@ Fluxo Alternativo: Se o saldo for insuficiente, o sistema informa o erro e suger
 Pós-condição: Aplicação realizada com sucesso.
 
 # DIAGRAMA DE SEQUÊNCIA 
-![Capturar55](https://github.com/user-attachments/assets/9d3c92e7-7a70-491c-9816-984e480832cd)
+![image](https://github.com/user-attachments/assets/f2ab63c4-f7ad-487d-b8ee-543d867db489)
 
 ---
 
