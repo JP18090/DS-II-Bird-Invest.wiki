@@ -1,5 +1,7 @@
 #Arquitetura de Componentes do Sistema
 
+![image](https://github.com/user-attachments/assets/82682e62-aae9-4d57-acd1-b76ab28a7f9b)
+
 ---
 
 ## 1. Autenticação
