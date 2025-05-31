@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Autenticação
+## 1. Autenticador
 
 **Responsabilidade:**  
 Gerencia o processo de login dos usuários. Valida credenciais no banco de dados e identifica o tipo de usuário (ex: administrador, usuário comum).
