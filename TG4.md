@@ -20,6 +20,7 @@ Fluxo Alternativo: Se o saldo for insuficiente, o sistema informa o erro e suger
 
 Pós-condição: Aplicação realizada com sucesso.
 
+---
 ![image](https://github.com/user-attachments/assets/81ae563b-5824-4fc4-9f49-10fbbdae9fdf)
 
 
