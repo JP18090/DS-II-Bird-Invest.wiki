@@ -1,9 +1,11 @@
-## Diagrama de Pacotes do Sistema
+# Diagrama de Pacotes do Sistema
 
 • Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
 • Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
 
+---
 ![image](https://github.com/user-attachments/assets/5fb93d4f-fcd1-4e11-acc1-a504251fc206)
+---
 
 ## Introdução
 Para a realização desse diagrama foram usados algumas partes presentes nos diagramas de Componentes e Sequência já desenvolvidos anteriormente. A base do diagrama usa a arquitetura de camadas para dividir o sistema de forma organizada, fazendo com que cada camada contenha os pacotes de suas funções.
