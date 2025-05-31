@@ -4,7 +4,7 @@ Problemática Considerada:
 * Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
 
 ---
-![image](https://github.com/user-attachments/assets/5fb93d4f-fcd1-4e11-acc1-a504251fc206)
+![image](https://github.com/user-attachments/assets/ec067583-a377-4bb9-bf9a-d36f7d9ce72f)
 ---
 
 ## Introdução
@@ -28,7 +28,7 @@ Contém os controladores responsáveis por orquestrar os casos de uso da aplica�
 * **ControllerConta**: Gerencia os casos de uso relacionados à conta do cliente, como criação e remoção de conta, alteração de dados pessoais, etc.
 
 
-* **ControllerInvestimento**: Controla os casos de uso ligados ao investimento, incluindo a criação de uma nova aplicação e a consulta de investimentos já existentes.
+* **ControllerInvestimento**: Controla os casos de uso ligados ao investimento, incluindo a criação de uma nova aplicação, consulta de fundos disponíveis para a aplicação e consulta de investimentos já existentes.
 
 
 
@@ -38,6 +38,8 @@ Agrupa os elementos centrais da lógica de negócio, representando os conceitos 
 
 
 * **Aplicacao**: Representa uma aplicação feita pelo investidor, armazenando seus dados essenciais (valor aplicado, fundo escolhido, data, etc.) e regras de negócio pertinentes.
+
+* **Fundos**: Representa os fundos armazenados no banco de dados que estão disponíveis para o investidor realizar sua aplicação.
 
 
 
