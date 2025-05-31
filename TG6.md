@@ -1,7 +1,7 @@
 # Diagrama de Pacotes do Sistema
-
-• Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
-• Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
+Problemática Considerada:
+* Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
+* Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
 
 ---
 ![image](https://github.com/user-attachments/assets/5fb93d4f-fcd1-4e11-acc1-a504251fc206)
